@@ -1,0 +1,99 @@
+{
+  "ab634b3b6a4f4a827b3d16a4cd85e56a2b762cebaa298aad6632926cea9d56bc": {
+    "deviceId": "ab634b3b6a4f4a827b3d16a4cd85e56a2b762cebaa298aad6632926cea9d56bc",
+    "publicKey": "UiSG0h0Oo-H3cCRh5L3z5oBZyu36QTmMTGk6wsiuNo8",
+    "platform": "win32",
+    "clientId": "gateway-client",
+    "clientMode": "backend",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "remoteIp": "127.0.0.1",
+    "tokens": {
+      "operator": {
+        "token": "0e677bf419074e36a333d2b05a38c9b1",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1772757172317,
+        "lastUsedAtMs": 1772762777182
+      }
+    },
+    "createdAtMs": 1772757172317,
+    "approvedAtMs": 1772757172317,
+    "displayName": "agent"
+  },
+  "52be15cd19e7600b89e2341d0ee9383348a593310ef720dab1b596778c9bca69": {
+    "deviceId": "52be15cd19e7600b89e2341d0ee9383348a593310ef720dab1b596778c9bca69",
+    "publicKey": "jh5Gaspinda1PeGUP1n7cOtYbN6dV2II62M-n8Ph14s",
+    "platform": "Win32",
+    "clientId": "clawdbot-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "remoteIp": "127.0.0.1",
+    "tokens": {
+      "operator": {
+        "token": "c5bf2a092c184a0c92a4d7c7dfe0cf50",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1772757317230,
+        "lastUsedAtMs": 1773014482213
+      }
+    },
+    "createdAtMs": 1772757317230,
+    "approvedAtMs": 1772757317230
+  },
+  "0a94430e429b9e1061f73f065217f9c323fbb2518c8dd8a0a47e30c5677c9962": {
+    "deviceId": "0a94430e429b9e1061f73f065217f9c323fbb2518c8dd8a0a47e30c5677c9962",
+    "publicKey": "pQKmOUivyceD__IrOYzIFRVvq4aUuPnnb2ehybnxvac",
+    "platform": "Win32",
+    "clientId": "clawdbot-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "remoteIp": "127.0.0.1",
+    "tokens": {
+      "operator": {
+        "token": "37311e98e80a4c6da3ed878ab5ccc1b8",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1773014662991,
+        "lastUsedAtMs": 1773016775380
+      }
+    },
+    "createdAtMs": 1773014662990,
+    "approvedAtMs": 1773014662990
+  }
+}

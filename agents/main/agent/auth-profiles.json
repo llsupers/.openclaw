@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "profiles": {
+    "dashscope:default": {
+      "type": "api_key",
+      "provider": "dashscope",
+      "key": "sk-2664ea2a8e7148eca4bb64ce4406ca0a"
+    }
+  },
+  "lastGood": {
+    "dashscope": "dashscope:default"
+  },
+  "usageStats": {
+    "dashscope:default": {
+      "lastUsed": 1772762931965,
+      "errorCount": 0
+    }
+  }
+}
